@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "estimator_commit": "67e4e7d7f658b572128c22698a0fb6226e1e8358",
+    "sage_version": "10.10",
+    "python_version": "3.14.10",
+    "rough_cost_model": "ADPS16",
+    "default_cost_model": "MATZOV",
+    "default_lwe_exclusions": [
+      "arora-gb",
+      "bkw"
+    ],
+    "N": 256,
+    "beta": 1
+  },
+  "10": {
+    "n": 10,
+    "q": 17179869053,
+    "k": 36,
+    "nu": 7,
+    "kap": 40,
+    "D": 42,
+    "sigma": 42240.0,
+    "sigma_D": 276986.2032665165,
+    "log2q": 33.99999998899916,
+    "MSIS-binding": {
+      "rough": 192.72,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 192.72
+      },
+      "full": 216.97061193005473,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 216.97061193005473
+      }
+    },
+    "MSIS-aggregated": {
+      "rough": 153.29999999999998,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 153.29999999999998
+      },
+      "full": 179.24127573527696,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 179.24127573527696
+      }
+    },
+    "MLWE-hiding": {
+      "rough": 141.62692569001993,
+      "rough_via": "dual_hybrid",
+      "rough_all": {
+        "usvp": 144.54,
+        "dual_hybrid": 141.62692569001993
+      },
+      "full": 168.00542475037403,
+      "full_via": "dual_hybrid",
+      "all": {
+        "usvp": 170.8591186668901,
+        "bdd": 169.39532006531547,
+        "bdd_hybrid": 169.40777610690864,
+        "bdd_mitm_hybrid": 250.02720664786332,
+        "dual": 174.17972402982033,
+        "dual_hybrid": 168.00542475037403
+      }
+    }
+  },
+  "50": {
+    "n": 50,
+    "q": 68719476493,
+    "k": 117,
+    "nu": 8,
+    "kap": 41,
+    "D": 59,
+    "sigma": 78052.97401124444,
+    "sigma_D": 604595.7369350201,
+    "log2q": 35.99999999489847,
+    "MSIS-binding": {
+      "rough": 215.20399999999998,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 215.20399999999998
+      },
+      "full": 238.6845717028251,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 238.6845717028251
+      }
+    },
+    "MSIS-aggregated": {
+      "rough": 170.236,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 170.236
+      },
+      "full": 195.60419243700295,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 195.60419243700295
+      }
+    },
+    "MLWE-hiding": {
+      "rough": 131.99011798513843,
+      "rough_via": "dual_hybrid",
+      "rough_all": {
+        "usvp": 134.32,
+        "dual_hybrid": 131.99011798513843
+      },
+      "full": 158.3424517379683,
+      "full_via": "dual_hybrid",
+      "all": {
+        "usvp": 161.12279483377355,
+        "bdd": 159.7246284957293,
+        "bdd_hybrid": 159.72860598813529,
+        "bdd_mitm_hybrid": 232.8990430990169,
+        "dual": 164.14527431688077,
+        "dual_hybrid": 158.3424517379683
+      }
+    }
+  },
+  "100": {
+    "n": 100,
+    "q": 137438953349,
+    "k": 218,
+    "nu": 8,
+    "kap": 41,
+    "D": 68,
+    "sigma": 106542.96320264421,
+    "sigma_D": 885012.3205650868,
+    "log2q": 36.99999999870887,
+    "MSIS-binding": {
+      "rough": 207.612,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 207.612
+      },
+      "full": 231.429254946592,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 231.429254946592
+      }
+    },
+    "MSIS-aggregated": {
+      "rough": 163.81199999999998,
+      "rough_via": "lattice",
+      "rough_all": {
+        "lattice": 163.81199999999998
+      },
+      "full": 189.4799941339156,
+      "full_via": "lattice",
+      "all": {
+        "lattice": 189.4799941339156
+      }
+    },
+    "MLWE-hiding": {
+      "rough": 151.85930855565508,
+      "rough_via": "dual_hybrid",
+      "rough_all": {
+        "usvp": 155.052,
+        "dual_hybrid": 151.85930855565508
+      },
+      "full": 177.87477055141846,
+      "full_via": "dual_hybrid",
+      "all": {
+        "usvp": 181.0636843110014,
+        "bdd": 179.62769043527058,
+        "bdd_hybrid": 179.64988149375753,
+        "bdd_mitm_hybrid": 265.45413914881317,
+        "dual": 184.3290338377538,
+        "dual_hybrid": 177.87477055141846
+      }
+    }
+  }
+}
